@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Example</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 600px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        
+        .info {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .info h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        .info ul {
+            list-style-position: inside;
+            color: #555;
+        }
+        
+        .info li {
+            margin: 8px 0;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 DevOps Example</h1>
+        <p>Welcome to your containerized web application!</p>
+        <div class="info">
+            <h2>What's Next?</h2>
+            <ul>
+                <li>Build the Docker image: <code>docker build -t devops-example .</code></li>
+                <li>Run the container: <code>docker run -p 80:80 devops-example</code></li>
+                <li>Visit your app: <code>http://localhost</code></li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h2>Application Details</h2>
+            <ul>
+                <li>Framework: Static HTML with CSS</li>
+                <li>Server: Nginx</li>
+                <li>Environment: Docker Container</li>
+                <li>Status: ✅ Running</li>
+            </ul>
+        </div>
+        <div class="footer">
+            <p>Built with Docker DevOps best practices</p>
+        </div>
+    </div>
+</body>
+</html>
